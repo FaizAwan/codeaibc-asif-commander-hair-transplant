@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><link rel="icon" href="data:,"><title>COMMANDER HAIR — Hair Transplant, Commander City</title>
+<meta name="description" content="COMMANDER HAIR premium men's hair transplant studio concept for Commander City. Consultation demo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Fraunces:ital,opsz,wght@1,9..144,600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:#0c0a09;color:#f5efe6;font-family:Archivo,system-ui,sans-serif;overflow-x:hidden;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{max-width:100%;display:block}a{color:inherit}button,input,select{font:inherit;min-height:44px}
+.top{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:linear-gradient(#0c0a09e6,transparent)}
+.logo{font-weight:900;letter-spacing:.14em;font-size:14px}.logo b{color:#d4a94e}.demo{font-size:10px;letter-spacing:.18em;border:1px solid #d4a94e88;color:#e8c87a;padding:7px 10px;border-radius:99px}
+.book{background:#d4a94e;color:#171106;font-weight:900;border:0;border-radius:99px;padding:10px 16px;cursor:pointer}
+/* pinned scroll scene */
+.scene{height:280vh;position:relative}.pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center;background:radial-gradient(60% 50% at 50% 38%,#3a2417,#0c0a09 70%)}
+.giant{position:absolute;font-weight:900;font-size:clamp(90px,24vw,340px);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px #d4a94e55;white-space:nowrap;will-change:transform}
+.giant.solid{color:#f5efe614;-webkit-text-stroke:0}
+.portrait{width:min(62vw,430px);aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:220px 220px 22px 22px;box-shadow:0 40px 90px #000c;will-change:transform;z-index:2}
+@media(max-width:640px){.portrait{width:78vw}.giant{font-size:26vw;top:15%}.logo{font-size:12px}.demo{font-size:8px;padding:6px 7px}.book{padding:9px 12px}}
+.caption{position:absolute;z-index:3;left:18px;right:18px;bottom:calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center}
+.caption h1{font-size:clamp(30px,6vw,58px);line-height:.95;font-weight:900}.caption h1 em{font-family:Fraunces,serif;color:#e8c87a;font-weight:600}
+.caption p{color:#cfc4b2;margin:10px auto 14px;max-width:520px;font-size:15px;line-height:1.5}
+.scrollhint{position:absolute;top:76px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;color:#a99b85;z-index:3}
+section{padding:76px 18px;max-width:1120px;margin:auto}
+.k{color:#d4a94e;letter-spacing:.28em;font-size:11px;font-weight:700}h2{font-size:clamp(34px,6vw,64px);line-height:.98;font-weight:900;margin:12px 0 14px}h2 em{font-family:Fraunces,serif;color:#e8c87a}
+.lead{color:#cfc4b2;line-height:1.65;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:30px}
+.card{background:#171310;border:1px solid #ffffff14;border-radius:20px;padding:22px}.card .n{font-family:Fraunces,serif;font-style:italic;color:#d4a94e;font-size:26px}.card h3{margin:10px 0 8px;font-size:20px}.card p{color:#bdb09a;line-height:1.6;font-size:14.5px}
+.wide{border-radius:26px;overflow:hidden;position:relative;margin-top:26px}.wide img{width:100%;height:min(62vh,560px);object-fit:cover}
+.wide figcaption{position:absolute;left:16px;bottom:16px;background:#0c0a09cc;backdrop-filter:blur(8px);padding:12px 16px;border-radius:14px;font-size:13px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}@media(max-width:760px){.split{grid-template-columns:1fr}}
+.split img{border-radius:24px;height:100%;min-height:320px;object-fit:cover;width:100%}
+.steps{display:grid;gap:0;margin-top:24px}.step{display:flex;gap:18px;padding:20px 4px;border-top:1px solid #ffffff18}.step b{font-family:Fraunces,serif;font-style:italic;color:#d4a94e;font-size:28px;min-width:52px}.step p{color:#bdb09a;line-height:1.6;margin-top:4px}
+/* designer */
+.designer{background:#171310;border:1px solid #ffffff14;border-radius:26px;padding:22px;margin-top:28px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chip{background:#241d17;color:#f5efe6;border:1px solid #ffffff22;border-radius:99px;padding:10px 16px;cursor:pointer;font-weight:700}.chip.on{background:#d4a94e;color:#171106;border-color:#d4a94e}
+label{font-size:13px;color:#cfc4b2;display:block;margin:16px 0 6px}input[type=range]{width:100%;accent-color:#d4a94e}
+.out{background:#0c0a09;border-radius:16px;padding:16px;margin-top:16px;line-height:1.6}.out b{color:#e8c87a;font-size:24px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}@media(max-width:640px){form{grid-template-columns:1fr}}
+input,select{background:#171310;border:1px solid #ffffff24;color:#f5efe6;border-radius:14px;padding:13px 15px;width:100%}
+.full{grid-column:1/-1}.note{font-size:12.5px;color:#9c8f78;line-height:1.6;margin-top:14px}
+details{border-top:1px solid #ffffff18;padding:18px 2px}summary{cursor:pointer;font-weight:800;min-height:32px}details p{color:#bdb09a;line-height:1.65;margin-top:8px}
+footer{padding:44px 18px 90px;text-align:center;color:#9c8f78;border-top:1px solid #ffffff14;line-height:1.7}
+.reveal{opacity:1}
+@media(prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}}
+</style></head><body>
+<header class="top"><div class="logo">COMMANDER <b>HAIR</b></div><span class="demo">DEMO CONCEPT</span><button class="book" onclick="document.getElementById('consult').scrollIntoView({behavior:'smooth'})">Consultation</button></header>
+
+<div class="scene" id="scene"><div class="pin">
+<div class="scrollhint">SCROLL ↓</div>
+<div class="giant solid" id="g1">HAIR</div><div class="giant" id="g2">COMMANDER</div>
+<img class="portrait" id="portrait" src="__IMG0__" alt="Confident man in a dark suit with a burgundy tie">
+<div class="caption"><h1 id="capH">Your hairline.<br><em>Your command.</em></h1>
+<p>Premium men's hair restoration studio concept for Commander City — designed around a private consultation first, never a rushed decision.</p>
+<button class="book" onclick="document.getElementById('designer').scrollIntoView({behavior:'smooth'})">Design my hairline ↓</button></div>
+</div></div>
+
+<section class="reveal"><p class="k">THE STUDIO</p><h2>Private. Calm.<br><em>Built for men.</em></h2>
+<p class="lead">A dark, gold-trimmed treatment suite concept — one client at a time, honest assessment of your donor area, and a plan explained in plain words before anything is booked.</p>
+<figure class="wide"><img src="__IMG1__" alt="Luxury hair transplant treatment suite with burgundy chair and gold trim" loading="lazy"><figcaption>Treatment suite — concept imagery, not the actual Commander City premises</figcaption></figure></section>
+
+<section class="reveal"><p class="k">OPTIONS DISCUSSED AT CONSULTATION</p><h2>Techniques,<br><em>explained honestly.</em></h2>
+<div class="grid">
+<div class="card"><div class="n">01</div><h3>FUE</h3><p>Individual follicles moved from the donor area to thinning zones. Suitability depends on your donor density and hair-loss pattern.</p></div>
+<div class="card"><div class="n">02</div><h3>DHI</h3><p>Implantation with a pen-style tool, often discussed for hairline and density work. Your surgeon advises if it fits your case.</p></div>
+<div class="card"><div class="n">03</div><h3>PRP Support</h3><p>Platelet-rich plasma sessions sometimes used alongside a plan. Evidence and expectations are discussed openly — no guarantees promised.</p></div>
+<div class="card"><div class="n">04</div><h3>Beard &amp; Brows</h3><p>Restoration for patchy beard areas, discussed only after the same donor assessment as scalp work.</p></div>
+</div></section>
+
+<section class="reveal" id="designer"><p class="k">INTERACTIVE · ILLUSTRATION ONLY</p><h2>Sketch your<br><em>hairline.</em></h2>
+<p class="lead">Pick a shape and density to start the conversation. This drawing is an illustration to discuss at consultation — it is not a predicted result.</p>
+<div class="designer">
+<svg id="head" viewBox="0 0 320 300" style="width:min(100%,380px);margin:auto;display:block" role="img" aria-label="Illustrated head showing selected hairline shape">
+<ellipse cx="160" cy="150" rx="105" ry="128" fill="#2a2019" stroke="#d4a94e" stroke-width="1.5"/>
+<ellipse cx="55" cy="160" rx="14" ry="26" fill="#2a2019" stroke="#d4a94e"/><ellipse cx="265" cy="160" rx="14" ry="26" fill="#2a2019" stroke="#d4a94e"/>
+<g id="dots" fill="#e8c87a"></g><path id="line" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="118" cy="168" r="5" fill="#f5efe6"/><circle cx="202" cy="168" r="5" fill="#f5efe6"/>
+<path d="M125 232 Q160 248 195 232" fill="none" stroke="#f5efe6" stroke-width="3" stroke-linecap="round"/></svg>
+<div class="chips" id="shapes">
+<button class="chip on" data-s="natural">Natural</button><button class="chip" data-s="straight">Straight</button>
+<button class="chip" data-s="mature">Mature</button><button class="chip" data-s="crown">Crown focus</button></div>
+<label for="density">Coverage area you want to discuss — <span id="dLab">Hairline + front</span></label>
+<input type="range" id="density" min="1" max="4" step="1" value="2">
+<div class="out" id="estimate"></div>
+<p class="note">Graft numbers can only be set after an in-person donor assessment. Nothing here is a quote, a price, or a promised outcome.</p>
+</div></section>
+
+<section class="reveal"><div class="split">
+<img src="__IMG2__" alt="Practitioner examining a patient's hairline during consultation" loading="lazy">
+<div><p class="k">THE JOURNEY</p><h2>Consultation<br><em>comes first.</em></h2>
+<div class="steps">
+<div class="step"><b>1</b><div><h3>Assessment</h3><p>Your hair-loss pattern, donor area and medical history are reviewed before any recommendation.</p></div></div>
+<div class="step"><b>2</b><div><h3>Design together</h3><p>The hairline is drawn and adjusted with you in the mirror — age-appropriate, never copied from a photo.</p></div></div>
+<div class="step"><b>3</b><div><h3>Procedure day</h3><p>Steps, duration, aftercare and time off work are explained in writing beforehand.</p></div></div>
+<div class="step"><b>4</b><div><h3>Aftercare &amp; reviews</h3><p>Washing guidance, follow-up checks and honest timelines — growth is gradual over months.</p></div></div>
+</div></div></div>
+<figure class="wide"><img src="__IMG3__" alt="Hairline being marked during a consultation while the patient checks a mirror" loading="lazy"><figcaption>Hairline design discussion — concept imagery</figcaption></figure></section>
+
+<section class="reveal" id="consult"><p class="k">CONSULTATION DEMO</p><h2>Book a private<br><em>consultation.</em></h2>
+<p class="lead">Demo form — it prepares your request summary on this device only. No phone number is published on this concept page yet.</p>
+<form id="form">
+<input required id="name" placeholder="Your name" autocomplete="name">
+<select id="area"><option>Hairline / front</option><option>Crown</option><option>Full coverage discussion</option><option>Beard</option><option>Not sure — advise me</option></select>
+<select id="when"><option>Weekday morning</option><option>Weekday evening</option><option>Weekend</option></select>
+<select id="age"><option>Age 25–34</option><option>Age 35–44</option><option>Age 45+</option><option>Under 25</option></select>
+<button class="book full" type="submit">Prepare my consultation request</button>
+</form>
+<div class="out" id="summary" hidden></div>
+<button class="chip" id="copy" hidden style="margin-top:12px">Copy request summary</button></section>
+
+<section class="reveal"><p class="k">QUESTIONS</p><h2>Before you<br><em>decide.</em></h2>
+<details><summary>Will it look natural?</summary><p>That depends on design, donor quality and healing. A good consultation shows you what is realistic for your hair — this demo page deliberately shows no before/after photos and makes no result claims.</p></details>
+<details><summary>How many grafts do I need?</summary><p>Only an in-person assessment can say. Online numbers are rough discussion ranges, never a quote.</p></details>
+<details><summary>Is there a price list?</summary><p>Not on this concept. Pricing is confirmed in writing after assessment, once the plan is agreed.</p></details>
+<details><summary>Where in Commander City?</summary><p>Location details will be added when the studio is confirmed. This page is a design demo for Commander City.</p></details>
+</section>
+<footer><b style="color:#f5efe6">COMMANDER HAIR</b> · Commander City<br>Demo concept — no results, prices, doctors or testimonials are claimed on this page.<br>Medical decisions belong in a real consultation with a qualified surgeon.</footer>
+
+<script>
+// scroll camera: portrait zooms, giant type drifts, headline swaps
+var scene=document.getElementById('scene'),portrait=document.getElementById('portrait'),g1=document.getElementById('g1'),g2=document.getElementById('g2'),cap=document.getElementById('capH'),ticking=false;
+var heads=['Your hairline.<br><em>Your command.</em>','Designed with you.<br><em>In the mirror.</em>','Confidence,<br><em>restored honestly.</em>'];
+function frame(){ticking=false;var r=scene.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(scene.offsetHeight-innerHeight)));
+portrait.style.transform='scale('+(1+p*.55)+') translateY('+(p*40)+'px)';
+g1.style.transform='translateX('+(-p*120)+'px) scale('+(1+p*.3)+')';g2.style.transform='translateX('+(p*160-80)+'px)';
+var h=heads[p<.38?0:p<.72?1:2];if(cap.innerHTML!==h)cap.innerHTML=h;}
+addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});frame();
+// reveal
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+// hairline designer
+var shape='natural',labels=['','Hairline only','Hairline + front','Front + mid-scalp','Front + crown discussion'];
+var ranges=['','a small hairline session','a front-zone session','a larger front session','a multi-zone plan, possibly staged'];
+function draw(){var d=+document.getElementById('density').value;document.getElementById('dLab').textContent=labels[d];
+var top={natural:78,straight:66,mature:92,crown:70}[shape],curve={natural:34,straight:10,mature:22,crown:26}[shape];
+document.getElementById('line').setAttribute('d','M62 '+(top+curve)+' Q160 '+(top-curve)+' 258 '+(top+curve));
+var dots='',rows=3+d*3;for(var i=0;i<rows;i++){var y=top-6-i*9;if(y<34)break;var w=92-Math.abs(y-90)*.35;
+for(var x=160-w;x<=160+w;x+=13){var yy=y+((x-160)*(x-160))/(w*w)*curve*.7;dots+='<circle cx="'+x.toFixed(0)+'" cy="'+yy.toFixed(0)+'" r="2.6" opacity="'+(0.45+Math.random()*.55).toFixed(2)+'"/>'}}
+if(shape==='crown'){for(var a=0;a<40;a++){var t=a/40*6.283;dots+='<circle cx="'+(160+Math.cos(t)*34)+'" cy="'+(52+Math.sin(t)*16)+'" r="2.6"/>'}}
+document.getElementById('dots').innerHTML=dots;
+document.getElementById('estimate').innerHTML='Your discussion sketch: <b>'+shape+'</b> hairline · '+labels[d].toLowerCase()+'<br>Typically discussed as '+ranges[d]+' — final graft count only after donor assessment.';}
+document.getElementById('shapes').addEventListener('click',function(e){if(!e.target.dataset.s)return;shape=e.target.dataset.s;
+document.querySelectorAll('#shapes .chip').forEach(function(c){c.classList.toggle('on',c===e.target)});draw()});
+document.getElementById('density').addEventListener('input',draw);draw();
+// consultation demo
+document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();
+var s=document.getElementById('summary');s.hidden=false;
+s.innerHTML='<b>Request ready, '+document.getElementById('name').value.trim()+'.</b><br>COMMANDER HAIR consultation — '+document.getElementById('area').value+' · '+document.getElementById('when').value+' · '+document.getElementById('age').value+' · Hairline sketch: '+shape+', '+labels[+document.getElementById('density').value].toLowerCase()+'.<br><span style="color:#9c8f78">Demo only — nothing was sent. Copy this summary to share when booking opens.</span>';
+document.getElementById('copy').hidden=false;s.scrollIntoView({behavior:'smooth',block:'center'})});
+document.getElementById('copy').addEventListener('click',function(){var b=this;
+navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('summary').innerText).then(function(){b.textContent='Copied ✓'})});
+</script><script src="imgs0.js"></script><script>(function(){function fix(){document.querySelectorAll('img').forEach(function(im){var s=im.getAttribute('src')||'';var m=s.match(/__IMG(\d+)__/);if(m&&window.__IMGS[m[1]])im.src=window.__IMGS[m[1]];});document.querySelectorAll('[style]').forEach(function(el){var st=el.getAttribute('style');if(st&&st.indexOf('__IMG')>-1)el.setAttribute('style',st.replace(/__IMG(\d+)__/g,function(_,n){return window.__IMGS[n]||'';}));});}document.addEventListener('DOMContentLoaded',fix);setInterval(fix,800);})();</script></body></html>
